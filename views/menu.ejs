@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+  <h1>Full Menu</h1>
+ <h3> 
+    <h2>Mains</h2>
+<% menu.forEach((item) => { %>
+  <%  if(item.category === 'mains'){ %>
+   <% if(item.rating === 5){ %>
+        <h5> ⭐ <%= item.name %> </h5>
+  <%  } else { %>
+<h5><%= item.name %> </h5>
+  <%  } %>
+<h5><%= item.price %></h5>
+<h5><%= item.rating %></h5>
+<h5><%= item.details %></h5>
+<% } %>
+<% }); %>
+
+<h2>Desserts</h2>
+<% menu.forEach((item) => { %>
+  <%  if(item.category === 'desserts'){ %>
+<% if(item.rating === 5){ %>
+        <h5> ⭐ <%= item.name %> </h5>
+  <%  } else { %>
+<h5><%= item.name %> </h5>
+  <%  } %>
+<h5><%= item.price %></h5>
+<h5><%= item.rating %></h5>
+<h5><%= item.details %></h5>
+   <% } %>
+<% }); %>
+
+<h2>Sides</h2>
+<% menu.forEach((item) => { %>
+  <%  if(item.category === 'sides'){ %>
+<% if(item.rating === 5){ %>
+        <h5> ⭐ <%= item.name %> </h5>
+  <%  } else { %>
+<h5><%= item.name %> </h5>
+  <%  } %>
+<h5><%= item.price %></h5>
+<h5><%= item.rating %></h5>
+<h5><%= item.details %></h5>
+   <% } %>
+<% }); %>
+
+ </h3>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= newCateg %></title>
+</head>
+<body>
+      <%- include('./partials/nav') %>
+      <h1><%= newCateg %></h1>
+<%  menuItems.forEach((item) => { %>
+<% if(item.rating === 5){ %>
+    <h5> ⭐ <%= item.name %> </h5>
+  <%  } else { %>
+<h5><%= item.name %> </h5>
+  <%  } %>
+    <h4><%= item.price %></h4>
+    <h4><%= item.rating %></h4>
+    <h4><%= item.details %></h4>
+<%  }) %>
+</body>
+</html>
